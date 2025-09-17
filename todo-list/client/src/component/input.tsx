@@ -55,7 +55,6 @@ function TaskInput({ onTaskAdded }: TaskInputProps) {
           fontSize: "14px",
           border: "none",
           borderRadius: "6px",
-          cursor: "pointer",
         }}
       >
         Thêm công việc

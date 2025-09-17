@@ -51,7 +51,6 @@ function DeleteModal({ show, onClose, onConfirm, taskTitle }: DeleteModalProps) 
               background: "#ccc",
               border: "none",
               borderRadius: "4px",
-              cursor: "pointer",
             }}
           >
             Hủy
@@ -64,7 +63,6 @@ function DeleteModal({ show, onClose, onConfirm, taskTitle }: DeleteModalProps) 
               color: "#fff",
               border: "none",
               borderRadius: "4px",
-              cursor: "pointer",
             }}
           >
             Xóa
